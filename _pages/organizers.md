@@ -39,11 +39,6 @@ nav_order: 3
 * <a href="https://scholar.google.com/citations?user=mjfYEY8AAAAJ&hl=en">Peyman Gholami</a>, University of Illinois Chicago
 * <a href="https://www.linkedin.com/in/djoser-simeu-008b3120b/">Djoser Simeu</a>, LIG Inria
 
-  
-### Webmaster (Tentative)
-
-* <a href="https://mcopik.github.io/">Marcin Copik</a>, ETH Zürich
-
 ### Workshop Organizers
 
 * <a href="https://perso.ens-lyon.fr/laurent.lefevre/">Laurent Lefèvre</a>,  Inria, Lyon
