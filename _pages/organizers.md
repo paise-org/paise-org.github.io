@@ -27,6 +27,7 @@ nav_order: 3
 * Francesc Lordan, Barcelona Supercomputing Center
 * Richard Mortier, University of Cambridge
 * Gianluca Palermo, DEIB, Politecnico di Milano
+* Michael E. Papka, University of Illinois Chicago
 * Issam Rais, UiT, The Arctic University of Norway
 * Hari Subramoni, The Ohio State University
 * Amit Trivedi, University of Illinois at Chicago
